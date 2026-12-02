@@ -1,15 +1,14 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "skybal",
+  "productName": "Skybal Master-Vey",
   "version": "0.1.0",
-  "identifier": "com.skybal.skybal",
+  "identifier": "com.skybal.master-vey",
   "app": {
     "withGlobalTauri": true,
     "windows": [
       {
         "title": "skybal",
-        "fullscreen": true,
-        "url": "https://smart-service.skybalpos.com"
+        "fullscreen": true
       }
     ],
     "security": {
@@ -21,7 +20,7 @@
     "category": "Business",
     "copyright": "© 2022 Skybal All rights reserved.",
     "publisher": "skybal",
-    "homepage": "https://skybalpos.com",
+    "homepage": "https://skybal.org",
     "license": "Proprietary",
     "shortDescription": "Skybal for all system.",
     "targets": ["nsis"],
